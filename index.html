@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The plan gates in cold email tools that catch teams out | OneGTMLab</title>
+<meta name="description" content="Two cold email senders can both say &#x27;API and webhooks included&#x27; and still disagree about which plan you need to use them">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1b1f23}pre{background:#f6f8fa;padding:1rem;overflow:auto}code{background:#f6f8fa;padding:.1em .3em}table{border-collapse:collapse}td,th{border:1px solid #d0d7de;padding:.3rem .6rem}</style>
+</head><body>
+<main>
+<h1 dir="auto">The plan gates in cold email tools that catch teams out</h1>
+<p dir="auto">Two cold email senders can both say "API and webhooks included" and still disagree about which plan you need to use them. That mismatch is the cheapest mistake to avoid, because it is visible before you pay. The <a href="https://www.onegtmlab.dev/tool-directory/compare/quickmail-vs-smartlead">QuickMail vs Smartlead comparison</a>, verified on 25 Oct 2026, spells out where each feature switches on. Here is a walk through the gates.</p>
+<h2 dir="auto">Gate one: the API</h2>
+<p dir="auto">On QuickMail, Starter at $49 a month has no API and no MCP. Growth at $99 a month is the cheapest plan with full API access. QuickMail's API is GraphQL only, and the raw key goes in the Authorization header with no Bearer prefix.</p>
+<p dir="auto">On Smartlead, Base at $39 a month has no API and no webhooks. Pro, at $94 a month billed monthly, is the cheapest plan with the API. It is a REST API, and the key goes in the query string as api_key, which makes it part of every request URL.</p>
+<h2 dir="auto">Gate two: webhooks</h2>
+<p dir="auto">This is where the two diverge. QuickMail's event webhooks are on the Agency plan only, at $299 a month. They cover 13 events such as first open, first reply, bounce, unsubscribe and opportunity status, set at organisation level and enabled per workspace. Requests carry no signing secret, so the page advises adding your own token to the URL. Webhook steps inside a sequence do work on other plans.</p>
+<p dir="auto">Smartlead's webhooks start from Pro, the same plan as the API. Events include email sent, opened, clicked, replied and bounced, lead category updated, and mailbox or LinkedIn disconnected, set per user, client or campaign.</p>
+<p dir="auto">So if reacting to replies in real time matters, the entry point to that feature is $94 a month on one and $299 on the other, as the page states.</p>
+<h2 dir="auto">Gate three: sending volume</h2>
+<p dir="auto">Neither charges per mailbox. Both give unlimited mailboxes; the plan limits are volume and contacts.</p>
+<ul dir="auto">
+<li>QuickMail: 5,000 emails a month on Starter, 100,000 on Growth and 500,000 on Agency, with uploaded contacts of 1,000, 25,000 and 100,000.</li>
+<li>Smartlead: 6,000 sends a month on Base, 90,000 on Pro, 150,000 on Smart and 500,000 on Prime, with stored contacts of 2,000, 30,000, then unlimited.</li>
+</ul>
+<p dir="auto">Because mailbox count is not a plan limit, it is set by how many sends each mailbox can safely carry. The page notes that its own launch checklist caps every mailbox at 15 sends a day.</p>
+<h2 dir="auto">Gate four: the data and the extras</h2>
+<p dir="auto">QuickMail has no contact database; it sends to leads you import. Smartlead sells verified prospect emails through SmartProspect, a flat $59 a month on top of Base or Pro, with 50,000 included on Smart and 170,000 on Prime.</p>
+<p dir="auto">Smartlead also sells mailboxes in the app: fresh Google or Outlook ones at $4.50 a month with domains at $13 a year, or pre-warmed ones at $9 a month with domains at $18 a year. QuickMail does not list that and sends through the mailboxes you connect.</p>
+<p dir="auto">Warmup is not a gate on either. QuickMail lists a free AutoWarmer with MailFlow on every plan, and Smartlead includes a warmup pool on every plan, with the tier rising from Foundation on Base to Growth on Pro and Premium on Smart and Prime.</p>
+<h2 dir="auto">Limits that affect scripts</h2>
+<p dir="auto">QuickMail allows 10 requests per 10 seconds per agency, shared with its MCP server, and returns 429 when exceeded. Its lead mutations take 1 to 100 ids per call. Smartlead documents tiers of 60 or 120 requests a minute shared by all admin keys, and takes up to 400 leads per import request. Up to 25 admin keys share one rate-limit pool.</p>
+<p dir="auto">Both have official MCP servers. QuickMail's is at api.quickmail.com/mcp with OAuth sign-in and is not on Starter. Smartlead's runs over SSE at mcp.smartlead.ai with the key in the URL, and listed 168 tools on the review date.</p>
+<h2 dir="auto">Agencies and trials</h2>
+<p dir="auto">QuickMail's Agency plan includes 2 workspaces, with $49 a month for each extra. Smartlead's client workspaces with white-label are $29 a month each from Pro, and Prime includes 3 or more.</p>
+<p dir="auto">Neither has a free plan; both give 14-day trials. QuickMail's requires a card, does not auto-subscribe when it ends, and caps you at 100 imported leads and 100 emails a day. Smartlead's needs no card, showed 2,500 sends a month and 1,250 contacts, and had an API key already created.</p>
+<h2 dir="auto">Putting it together</h2>
+<p dir="auto">The page's summary: choose QuickMail for email plus LinkedIn steps in one sequence, including connection requests and InMails, with unlimited users and LinkedIn accounts at a flat price. Choose Smartlead for the lowest entry price, API and webhooks on the same plan, a lead database in the same app, and white-label agency workspaces.</p>
+<p dir="auto">Pick neither if LinkedIn is your main channel and you run many sender accounts. Either way, clean the list before upload. For related tools, browse the <a href="https://www.onegtmlab.dev/tool-directory">tool and API directory</a>.</p>
+<p dir="auto">Jainendra Ojha, Founder and CEO, OneGTMLab</p>
+</main>
+<footer><p>Source: <a href="https://github.com/jaizendra-netizen/the-plan-gates-in-cold-email-tools-that-catch-te">github.com/jaizendra-netizen/the-plan-gates-in-cold-email-tools-that-catch-te</a>. Maintained by <a href="https://www.onegtmlab.dev">OneGTMLab</a>.</p></footer>
+</body></html>

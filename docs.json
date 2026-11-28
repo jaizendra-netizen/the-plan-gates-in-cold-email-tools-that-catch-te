@@ -1,0 +1,10 @@
+{
+  "name": "The plan gates in cold email tools that catch teams out",
+  "description": "Two cold email senders can both say 'API and webhooks included' and still disagree about which plan you need to use them",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
